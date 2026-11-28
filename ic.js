@@ -11,12 +11,27 @@
     adsRegister: ''                          // 'AW-18593159589/XXXXXXXX' - metka konversii "Perekhod na registratsiyu"
   };
   var KEY = 'ic_consent_v1';
-  var lang = 'ru';
+  var lang = ({ tg: 'tg', az: 'az', ka: 'ka' })[(document.documentElement.lang || 'ru').slice(0, 2)] || 'ru';
   var TXT = {
     ru: {
       label: 'Настройки cookie',
       text: 'Мы используем Google и Яндекс Метрику (cookie, IP-адрес, действия на сайте) для статистики и измерения рекламы. Без вашего согласия cookie не записываются. Подробнее:',
       more: 'Политика', ok: 'Принять', no: 'Отклонить'
+    },
+    tg: {
+      label: 'Танзимоти cookie',
+      text: 'Мо Google ва Яндекс Метрикаро (cookie, суроғаи IP, амалҳо дар сайт) барои омор ва чен кардани реклама истифода мебарем. Бе розигии шумо cookie сабт намешавад. Муфассалтар:',
+      more: 'Сиёсат', ok: 'Қабул', no: 'Рад кардан'
+    },
+    az: {
+      label: 'Cookie parametrləri',
+      text: 'Statistika və reklamın ölçülməsi üçün Google və Yandex Metrika-dan (cookie, IP ünvanı, saytdakı fəaliyyət) istifadə edirik. Razılığınız olmadan cookie yazılmır. Ətraflı:',
+      more: 'Siyasət', ok: 'Qəbul et', no: 'Rədd et'
+    },
+    ka: {
+      label: 'Cookie-ს პარამეტრები',
+      text: 'სტატისტიკისა და რეკლამის გასაზომად ვიყენებთ Google-სა და Yandex Metrika-ს (cookie, IP მისამართი, მოქმედებები საიტზე). თქვენი თანხმობის გარეშე cookie არ ინახება. დეტალურად:',
+      more: 'პოლიტიკა', ok: 'თანხმობა', no: 'უარყოფა'
     }
   }[lang];
 
